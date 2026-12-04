@@ -23,22 +23,28 @@ var me = new Person {
 ## 🛠️ 技术栈
 
 ### 💻 编程语言
-
+#### 目前在用的
 <!--
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
--->
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-fda4af?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-f9a8d4?style=for-the-badge&logo=dotnet&logoColor=white)
+-->
+<img src="https://skillicons.dev/icons?i=git,cs,dotnet,md,visualstudio,vscode,cloudflare,windows" />
+
+#### 曾经用过的（或者是玩过的）
+<img src="https://skillicons.dev/icons?i=cpp,py,js,ts,html,nodejs,vue,linux,ubuntu" />
 
 ### 🔧 开发工具
 
+<!--
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+-->
 
 ## 📊 GitHub 统计
 
@@ -53,6 +59,19 @@ var me = new Person {
 
 ---
 <div align="center">
+
+## 📝 博客与文章
+
+我偶尔会写一些文章，分享我的学习和经验。你可以前往我的博客或者主页。
+
+如果你有任何问题或想聊天，欢迎通过以下方式联系我：
+
+- 📧 邮箱: [cyan.01@outlook.com](mailto:xiaoyuer2333@outlook.com)
+- 🌐 网站: [主页](https://www.xiaoyuer.us.ci)
+- 🎨 博客：[博客](https://blog.xiaoyuer.us.ci) 
+
+
+<!--感谢你花时间访问我的 GitHub 主页！如果你喜欢我的项目或文章，欢迎给我一个 ⭐ 或者关注我，我会继续分享更多有趣的内容。-->
 
 ### 💬 一言
 
