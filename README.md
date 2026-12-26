@@ -33,7 +33,7 @@ var me = new Person {
 ![C#](https://img.shields.io/badge/C%23-fda4af?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-f9a8d4?style=for-the-badge&logo=dotnet&logoColor=white)
 -->
-<img src="https://skillicons.dev/icons?i=git,cs,dotnet,md,visualstudio,vscode,cloudflare,windows" />
+<img src="https://skillicons.dev/icons?i=github,git,cs,dotnet,md,visualstudio,vscode,cloudflare,windows" />
 
 #### 曾经用过的（或者是玩过的）
 <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,html,nodejs,vue,linux,ubuntu" />
@@ -56,6 +56,11 @@ var me = new Person {
 </p>
 
 </div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AWAurora233/AWAurora233/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AWAurora233/AWAurora233/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/AWAurora233/AWAurora233/output/github-snake.svg" />
+</picture>
 
 ## 📝 博客与文章
 
